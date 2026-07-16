@@ -2,7 +2,7 @@
 
 A small FastAPI service that sits in front of an LLM and survives the real world: it streams replies, enforces per-user daily budgets in Redis, fails open when Redis dies, and falls back gracefully when the LLM hangs or errors.
 
-**Live URL:** https://praxy-gateway-edk7.onrender.com/health
+**Live URL:** https://praxy-gateway-edk7.onrender.com
 
 ## API
 
